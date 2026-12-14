@@ -54,3 +54,6 @@ p { max-width: 38em; }
 footer { border-top: 1px solid var(--rule); margin-top: 80px; padding: 24px 0 48px; font-size: 14px; color: var(--muted); }
 footer p { margin: 0 0 6px; }
 footer strong { color: var(--ink); }
+
+.wordmark { display: inline-flex; align-items: center; gap: 10px; }
+.wordmark img { width: 28px; height: 28px; flex: none; }
